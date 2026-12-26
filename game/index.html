@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>BotArena v5 — replayable sealed-bid duel arena</title>
+<link rel="stylesheet" href="src/style.css"></head>
+<body>
+<header>
+  <div class="logo">BOT<span>ARENA</span> <em>v5</em></div>
+  <div class="counts" id="counts">20 bots · 380-duel Elo league · 366-event hash replay · 306-check self-test</div>
+  <nav id="tabs">
+    <button data-tab="arena">Arena</button><button data-tab="league">League</button>
+    <button data-tab="builder">Custom Builder</button><button data-tab="ko">Knockout + Replay</button>
+    <button data-tab="compare">Version A/B</button><button data-tab="dev">Developer</button>
+  </nav>
+</header>
+<main id="app"></main>
+<footer>Sealed-bid rules: 30 orders · size 1–5 · ceiling 8–28 · capacity 24/leg · cost 3/unit · valid bid &gt;cost, ≤ceiling · lowest valid wins · seat 0 wins ties · same orders twice, seats swapped · no valid bid = nobody</footer>
+<script type="module" src="src/app.js"></script>
+</body></html>
